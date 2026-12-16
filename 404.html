@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Answer on DuoQueue</title>
-<meta name="description" content="Someone shared a DuoQueue post. Open it on an iPhone with DuoQueue to answer in the app, or get DuoQueue free on the App Store. 18+, for teammates, not dates.">
+<meta name="description" content="Someone shared a DuoQueue post. Open it on an iPhone with DuoQueue to answer in the app, or get DuoQueue free on the App Store. 18+, teammates only.">
 
 <meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=https://apps.apple.com/app/apple-store/id6798837181?pt=129274943&amp;ct=invite&amp;mt=8">
+
 <link rel="icon" href="/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/favicon.png">
 <meta name="theme-color" content="#F6F3EA">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DuoQueue">
 <meta property="og:title" content="Answer on DuoQueue">
-<meta property="og:description" content="Someone shared a DuoQueue post. Open it on an iPhone with DuoQueue to answer in the app, or get DuoQueue free on the App Store. 18+, for teammates, not dates.">
+<meta property="og:description" content="Someone shared a DuoQueue post. Open it on an iPhone with DuoQueue to answer in the app, or get DuoQueue free on the App Store. 18+, teammates only.">
 <meta property="og:image" content="https://duoqueue.io/og-launch.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -782,6 +782,17 @@
   @media (prefers-reduced-motion: reduce) {
     .lockup-inner > * { animation: none; }
   }
+  .have-app {
+    max-width: 460px; margin: clamp(28px, 4vw, 44px) 0 0;
+    padding-top: clamp(20px, 3vw, 28px); border-top: 1px solid var(--rule);
+  }
+  .have-app h2 {
+    font-family: Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-weight: 800; font-size: clamp(19px, 2.2vw, 24px);
+    line-height: 1.25; letter-spacing: -0.01em; color: var(--ink); margin: 0 0 0.45em;
+  }
+  .have-app p { margin: 0 0 14px; }
+  .have-app p:last-child { margin-bottom: 0; }
+  .not-found { margin-top: clamp(28px, 4vw, 44px); }
 </style>
 </head>
 <body>
@@ -807,13 +818,20 @@
   <div class="wrap">
     <p class="eyebrow">Shared from DuoQueue</p>
     <h1 class="display">answer it in <span class="key">the app</span></h1>
-    <p class="lede">This link opens in DuoQueue on iPhone. Get the app, then enter the code from the post when you sign up.</p>
+    <p class="lede">This link opens in DuoQueue on iPhone. If it opened here instead, you can still answer with the code.</p>
+    <p class="sub">New to DuoQueue? Get the app, then enter the code from the post when you sign up.</p>
 
       <div class="get-app" id="get-app">
         <a class="cta" href="https://apps.apple.com/app/apple-store/id6798837181?pt=129274943&amp;ct=invite&amp;mt=8"><span class="cta-fit">Download on the App Store</span></a>
         <p class="promise">Free to download on iPhone, 18+ only. Bring whatever you play. Most players are in North America right now.</p>
       </div>
-    <p class="fineprint">Already have DuoQueue? Open it, tap Queue up, then Have a Duo Call code, and enter the code from the post.</p>
+    <div class="have-app">
+      <h2>Already have DuoQueue?</h2>
+      <p>Open it, tap <strong>Queue up</strong>, then <strong>Have a Duo Call code?</strong> and enter the code. Don't see it? Update DuoQueue first.</p>
+      <p class="fineprint">The code is in the post you tapped. It is also the end of this page's address, after duoqueue.io/i/. Copy the link before you open DuoQueue and the code fills in for you.</p>
+      <p><a class="cta-ghost" href="duoqueue://">Open DuoQueue</a></p>
+    </div>
+    <p class="fineprint not-found">Not here for a code? This page doesn't exist. Go to the <a href="/">DuoQueue home page</a>.</p>
   </div>
 </section>
 
